@@ -1,0 +1,2 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Hyperparameters><strategy_name>lstm</strategy_name><stop_loss type="float">0.08475318825935552</stop_loss><past_history type="int">48</past_history><stack_depth type="int">1</stack_depth><number_units_per_layer type="int">240</number_units_per_layer><epochs type="int">97</epochs><batch_size type="int">125</batch_size></Hyperparameters>

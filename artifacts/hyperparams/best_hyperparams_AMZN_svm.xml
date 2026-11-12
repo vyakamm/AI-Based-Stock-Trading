@@ -1,0 +1,2 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Hyperparameters><strategy_name>svm</strategy_name><past_history type="int">20</past_history><C type="float">1.0</C><kernel type="str">rbf</kernel><stop_loss type="float">0.03</stop_loss></Hyperparameters>

@@ -1,0 +1,2 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Hyperparameters><strategy_name>randomforest</strategy_name><past_history type="int">20</past_history><n_estimators type="int">200</n_estimators><max_depth type="int">8</max_depth><stop_loss type="float">0.03</stop_loss></Hyperparameters>
